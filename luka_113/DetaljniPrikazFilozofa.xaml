@@ -1,0 +1,134 @@
+﻿<Window x:Class="luka_113.DetaljniPrikazFilozofa"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:luka_113"
+        mc:Ignorable="d"
+        WindowStyle="None" Height="720" Width="1200"
+        AllowsTransparency="True"
+        WindowStartupLocation="CenterScreen"
+        Background="Transparent"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown">
+    <Canvas>
+        <!-- POZADINA -->
+        <Image Source="/SLIKE/poz.jpg" Stretch="Fill"
+               Canvas.Left="0" Canvas.Top="0"
+               Width="1200" Height="720"/>
+
+        <!-- NASLOV -->
+        <Label Content="PODACI O FILOZOFU" FontSize="45" FontWeight="Bold"
+               FontFamily="Georgia" Foreground="Black"
+               HorizontalContentAlignment="Center"
+               Width="560" Canvas.Left="292" Canvas.Top="120"/>
+
+        <!-- SADRŽAJ -->
+        <Grid Width="700" Canvas.Left="250" Canvas.Top="170">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="200"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Ime filozofa -->
+            <TextBlock Grid.Row="0" Grid.Column="0"
+                       Text="Ime filozofa:"
+                       FontFamily="Georgia" FontSize="18"
+                       FontWeight="Bold" Foreground="Black"
+                       Margin="0,10,0,10"/>
+            <TextBlock x:Name="textBoxNaziv"
+                       Grid.Row="0" Grid.Column="1"
+                       FontFamily="Georgia" FontSize="18"
+                       Foreground="Black" Margin="0,10,0,10"
+                       TextWrapping="Wrap"/>
+
+            <!-- Vijek -->
+            <TextBlock Grid.Row="1" Grid.Column="0"
+                       Text="Vijek filozofa:"
+                       FontFamily="Georgia" FontSize="18"
+                       FontWeight="Bold" Foreground="Black"
+                       Margin="0,10,0,10"/>
+            <TextBlock x:Name="textBoxBroj"
+                       Grid.Row="1" Grid.Column="1"
+                       FontFamily="Georgia" FontSize="18"
+                       Foreground="Black" Margin="0,10,0,10"/>
+
+            <!-- Slika -->
+            <TextBlock Grid.Row="2" Grid.Column="0"
+                       Text="Slika:"
+                       FontFamily="Georgia" FontSize="18"
+                       FontWeight="Bold" Foreground="Black"
+                       Margin="0,10,0,10"/>
+            <Image x:Name="imgSlika"
+                   Grid.Row="2" Grid.Column="1"
+                   Height="150" HorizontalAlignment="Left"
+                   Stretch="Uniform" Margin="0,10,0,10"
+                   ToolTip="Slika filozofa"/>
+
+            <!-- Opis -->
+            <TextBlock Grid.Row="3" Grid.Column="0"
+                       Text="Opis filozofa:"
+                       FontFamily="Georgia" FontSize="18"
+                       FontWeight="Bold" Foreground="Black"
+                       Margin="0,10,0,10"/>
+            <RichTextBox x:Name="richTextBoxFilozofi"
+                         Grid.Row="3" Grid.Column="1"
+                         IsReadOnly="True"
+                         BorderThickness="0"
+                         Background="Transparent"
+                         FontFamily="Georgia" FontSize="16"
+                         Margin="0,10,0,10"
+                         ScrollViewer.VerticalScrollBarVisibility="Auto">
+                <FlowDocument>
+                    <Paragraph>
+                        <Run Name="RichTextBoxText" FontFamily="Georgia" FontSize="16"/>
+                    </Paragraph>
+                </FlowDocument>
+            </RichTextBox>
+
+            <!-- Datum -->
+            <TextBlock Grid.Row="4" Grid.Column="0"
+                       Text="Datum dodavanja:"
+                       FontFamily="Georgia" FontSize="18"
+                       FontWeight="Bold" Foreground="Black"
+                       Margin="0,10,0,10"/>
+            <TextBlock x:Name="textBoxDatum"
+                       Grid.Row="4" Grid.Column="1"
+                       FontFamily="Georgia" FontSize="18"
+                       Foreground="Black" Margin="0,10,0,10"/>
+
+            <!-- Fajl -->
+            <TextBlock Grid.Row="5" Grid.Column="0"
+                       Text="RTF fajl:"
+                       FontFamily="Georgia" FontSize="18"
+                       FontWeight="Bold" Foreground="Black"
+                       Margin="0,10,0,10"/>
+            <TextBlock x:Name="textBoxFajl"
+                       Grid.Row="5" Grid.Column="1"
+                       FontFamily="Georgia" FontSize="18"
+                       Foreground="Black" Margin="0,10,0,10"
+                       TextWrapping="Wrap"/>
+
+            <!-- Dugme -->
+            <Button Grid.Row="6" Grid.Column="0"
+                    Grid.ColumnSpan="2"
+                    x:Name="btnZatvori"
+                    Content="Zatvori"
+                    Click="btnZatvori_Click"
+                    HorizontalAlignment="Center"
+                    FontFamily="Georgia" FontSize="14"
+                    Foreground="White" Background="Black"
+                    BorderThickness="0" Cursor="Hand"
+                    Width="150" Height="40"
+                    Margin="0,20,0,0"/>
+        </Grid>
+    </Canvas>
+</Window>

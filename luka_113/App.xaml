@@ -1,0 +1,9 @@
+﻿<Application x:Class="luka_113.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:luka_113"
+             StartupUri="Logovanje.xaml">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>

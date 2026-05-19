@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "FZ1OrjXLcoE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Korisnik\\Desktop\\HCI\\luka_113\\luka_113\\luka_113.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Korisnik\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.39\\microsoft.xaml.behaviors.wpf.1.1.39.nupkg.sha512",
+    "C:\\Users\\Korisnik\\.nuget\\packages\\notification.wpf\\8.0.0\\notification.wpf.8.0.0.nupkg.sha512",
+    "C:\\Users\\Korisnik\\.nuget\\packages\\system.valuetuple\\4.5.0\\system.valuetuple.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}

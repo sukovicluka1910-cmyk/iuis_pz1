@@ -1,0 +1,66 @@
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.csproj.AssemblyReference.cache
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\DetaljniPrikazFilozofa.g.cs
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\Dodavanje.g.cs
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\Izmjena.g.cs
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\Logovanje.g.cs
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113_MarkupCompile.cache
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113_MarkupCompile.lref
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\bin\Debug\net8.0-windows\luka_113.exe
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\bin\Debug\net8.0-windows\luka_113.deps.json
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\bin\Debug\net8.0-windows\luka_113.runtimeconfig.json
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\bin\Debug\net8.0-windows\luka_113.dll
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\bin\Debug\net8.0-windows\luka_113.pdb
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\bin\Debug\net8.0-windows\Notification.Wpf.dll
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\DetaljniPrikazFilozofa.baml
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\Dodavanje.baml
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\Izmjena.baml
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\Logovanje.baml
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.g.resources
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.AssemblyInfoInputs.cache
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.AssemblyInfo.cs
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.csproj.CoreCompileInputs.cache
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.csproj.Up2Date
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.dll
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\refint\luka_113.dll
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.pdb
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.genruntimeconfig.cache
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\ref\luka_113.dll
+C:\Users\Korisnik\Desktop\Luka Sukovic\luka_113\luka_113\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\bin\Debug\net8.0-windows\luka_113.exe
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\bin\Debug\net8.0-windows\luka_113.deps.json
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\bin\Debug\net8.0-windows\luka_113.runtimeconfig.json
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\bin\Debug\net8.0-windows\luka_113.dll
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\bin\Debug\net8.0-windows\luka_113.pdb
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\bin\Debug\net8.0-windows\Notification.Wpf.dll
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.csproj.AssemblyReference.cache
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\DetaljniPrikazFilozofa.g.cs
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\Dodavanje.g.cs
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\Izmjena.g.cs
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\Logovanje.g.cs
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113_MarkupCompile.cache
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113_MarkupCompile.lref
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\DetaljniPrikazFilozofa.baml
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\Dodavanje.baml
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\Izmjena.baml
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\Logovanje.baml
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.g.resources
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.AssemblyInfoInputs.cache
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.AssemblyInfo.cs
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.csproj.CoreCompileInputs.cache
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.csproj.Up2Date
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.dll
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\refint\luka_113.dll
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.pdb
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\luka_113.genruntimeconfig.cache
+C:\Users\Korisnik\Desktop\HCI\luka_113\luka_113\obj\Debug\net8.0-windows\ref\luka_113.dll

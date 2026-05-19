@@ -1,0 +1,164 @@
+﻿<Window x:Class="luka_113.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:luka_113"
+        mc:Ignorable="d"
+        Height="791" Width="1305"
+        Closing="Window_Closing"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown"
+        Background="Transparent"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None">
+
+    <Canvas Width="1300" Height="800">
+        <Canvas.Resources>
+            <local:RelativeToAbsolutePathConverter x:Key="PathConverter"/>
+        </Canvas.Resources>
+
+        <!-- POZADINA -->
+        <Image
+          Source="/SLIKE/poz.jpg"
+          Stretch="UniformToFill"
+          Canvas.Left="0"
+          Canvas.Top="-15"
+          Width="1302"
+          Height="758"
+          Panel.ZIndex="0"/>
+
+        <!-- SADRŽAJ -->
+        <Grid Canvas.Left="90" Canvas.Top="120" Width="1000">
+
+            <!-- NASLOV-->
+            <Label Content="ANTICKI FILOZOFI"
+                 FontWeight="Bold"
+                 FontFamily="Georgia"
+                 FontSize="40"
+                 Foreground="Black"
+                 HorizontalContentAlignment="Center"
+                 Background="Transparent"
+                 Margin="80,80,0,30"/>
+
+            <CheckBox x:Name="chkOznaciSve"
+                  ToolTip="Označi sve filozofe za brisanje"
+                  Content="Označi sve"
+                  Margin="225,145,0,0"
+                  FontFamily="Georgia"
+                  FontSize="14"
+                  Foreground="Black"
+                  Cursor="Hand"
+                  Checked="chkOznaciSve_Checked"
+                  Unchecked="chkOznaciSve_Unchecked"/>
+
+            <!-- TABELA -->  
+            <DataGrid x:Name="dataGridFilozofi"
+                    ItemsSource="{Binding Filozofi}"
+                    IsReadOnly="True"
+                    AutoGenerateColumns="False"
+                    BorderBrush="Black"
+                    BorderThickness="2"
+                    ColumnHeaderHeight="30"
+                    Width="700"
+                    Height="280"
+                    Margin="150,120,0,0"
+                    Background="#F5E6C5"
+                    SelectionChanged="dataGridFilozofi_SelectionChanged">
+
+                <DataGrid.Columns>
+
+                    <DataGridTemplateColumn Header="CheckBox" Width="*">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <CheckBox VerticalAlignment="Center"
+                                          HorizontalAlignment="Center"
+                                          MouseEnter="CheckBox_MouseEnter" Unchecked="CheckBox_Unchecked"/>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+                    <DataGridTemplateColumn Header="Hiperlink" Width="*" x:Name="hiperlink">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <TextBlock VerticalAlignment="Center"
+                                           HorizontalAlignment="Center">
+                                    <Hyperlink x:Name="Hyperlink"
+                                               Click="Hyperlink_Click"
+                                               Foreground="Black">
+                                               <TextBlock Text="{Binding ImeFilozofa}"/>
+                                    </Hyperlink>
+                                </TextBlock>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+                    <DataGridTemplateColumn Header="Slika" Width="*">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Image x:Name="img"
+                                       Source="{Binding Slika, Converter={StaticResource PathConverter}}"
+                                       Height="40"/>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+                    <DataGridTextColumn
+                        Header="Datum"
+                        Width="*"
+                        CanUserResize="False"
+                        FontSize="10"
+                        Binding="{Binding DatumDodavanja}"/>
+
+                </DataGrid.Columns>
+            </DataGrid>
+
+            <!-- DUGMAD -->
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center"
+                        Margin="150,450,0,0">
+
+                <Button x:Name="btnZatvori"
+                        ToolTip="Zatvori prozor i vrati se na prijavu"
+                        Content="Zatvori prozor"
+                        Click="btnZatvori_Click"
+                        FontSize="18"
+                        FontFamily="Georgia"
+                        Cursor="Hand"
+                        Width="180"
+                        Height="40"
+                        Background="Black"
+                        Foreground="White"
+                        BorderThickness="0"
+                        Margin="0,0,40,0"/>
+
+                <Button x:Name="btnObrisi"
+                        ToolTip="Obriši označene filozofe"
+                        Content="Obriši"
+                        Click="btnObrisi_Click"
+                        FontSize="18"
+                        FontFamily="Georgia"
+                        Cursor="Hand"
+                        Width="140"
+                        Height="40"
+                        Background="Black"
+                        Foreground="White"
+                        BorderThickness="0"
+                        Margin="0,0,40,0"/>
+
+                <Button x:Name="btnDodaj"
+                        ToolTip="Dodaj novog filozofa"
+                        Content="Dodaj filozofa"
+                        Click="btnDodaj_Click"
+                        FontSize="18"
+                        FontFamily="Georgia"
+                        Cursor="Hand"
+                        Width="180"
+                        Height="40"
+                        Background="Black"
+                        Foreground="White"
+                        BorderThickness="0"/>
+            </StackPanel>
+
+        </Grid>
+    </Canvas>
+</Window>
